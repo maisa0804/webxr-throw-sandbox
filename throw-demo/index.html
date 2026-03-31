@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>AR 投げデモ</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+  <div id="selectionPanel">
+    <h2>捨てるものを選んでください</h2>
+    <div id="choices" class="choices"></div>
+    <p id="selectedLabel" class="selectedLabel"></p>
+    <button id="btnAR" disabled>AR を開始</button>
+  </div>
+  <div id="hint">捨てるものを選んでから AR を開始。AR 中はタップ／クリックで的を置き、もう一度で投げる</div>
+  <script type="module" src="/js/throw-demo.js"></script>
+</body>
+</html>
